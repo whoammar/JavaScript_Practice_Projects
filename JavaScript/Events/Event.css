@@ -1,0 +1,13 @@
+#Diva{
+    background-color: black;
+height: 100px;
+width: 100px;
+border-radius: 50%;
+}
+#PhlaButton{
+    height: 40px;
+    width: 90px;
+    color: cadetblue;
+    background-color: lightblue;
+    border: 2px solid black;
+}

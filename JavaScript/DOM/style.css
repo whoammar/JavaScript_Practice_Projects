@@ -1,0 +1,21 @@
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 5px ;
+    border: 4px solid black;
+    background-color: aquamarine;
+}
+
+
+
+/* #heading{
+    color: blue;
+    text-decoration: dotted;
+}
+body{
+    background-color: beige;
+}
+p:first-child {
+    border: 2px orange;
+
+} */

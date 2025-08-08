@@ -1,0 +1,8 @@
+body{
+    background-color: beige;
+}
+.title-big{
+    background-color: grey;
+    color: black;
+    border: 1px solid white;
+}
